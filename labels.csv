@@ -1,0 +1,4 @@
+file,expected,source_frame,seconds,original_display,sha256
+images/no_person/no_person_01.png,no_person,630,21,no_helmet,d9ffffbdfa6db89604a4bd0aaa561ec681df4eaf0d1dcfb541186bb80a5dd4ed
+images/no_helmet/no_helmet_01.png,no_helmet,720,24,no_helmet,fca45c0a9508b9b1907d0fbadbba28891854002e9515cb2d606ca89d0a51bde1
+images/helmet/helmet_01.png,helmet,930,31,helmet,7c237438f5577a4dc390eddc3402f7ced2c3ae8cc8f6a27e16669f0cc01cfba5
